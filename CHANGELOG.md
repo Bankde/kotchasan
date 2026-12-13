@@ -5,6 +5,11 @@
 This is the first release of Kotchasan as a Composer package on its own. The
 framework code is the same as the `Kotchasan/` folder of adminframework.
 
+- New `Kotchasan\Xlsx` writes and reads real `.xlsx` workbooks with ZipArchive.
+  Numbers become number cells, strings stay text (codes keep leading zeros,
+  `=...` is never a formula), the header row is bold and frozen. `read()` returns
+  typed values and `toDate()` turns Excel date numbers into `Y-m-d`.
+  `Kotchasan\Xls` still sends an HTML table with an `.xls` name.
 - `composer require goragodwiriya/kotchasan` installs only the framework. The old
   repository also carried a demo site, CKEditor, a PDF library and skins.
 - Composer loads the classes from a classmap. The old `"psr-4": {"": "Kotchasan/"}`
@@ -152,3 +157,6 @@ These change behaviour that code may rely on; each item says what to write inste
 - `_method[]=x` and `?lang[]=x` no longer end in a 500, `Uri` handles nested
   query arrays, and `Text::description()`/`keywords()` keep text that has bytes
   that are not UTF-8.
+- `Form` gives a `textarea` field of a schema form the `icon-comments` icon.
+  It used `icon-comment`, which the Now.js icon font does not have, so the field
+  showed no icon.

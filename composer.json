@@ -45,6 +45,7 @@
         "ext-intl": "Internationalized domain names in Kotchasan\\Validator::email()",
         "ext-exif": "Photo orientation in Kotchasan\\Image",
         "ext-redis": "The redis query cache driver (CACHE_DRIVER = redis)",
+        "ext-zip": "Kotchasan\\Xlsx (reading and writing .xlsx workbooks)",
         "ext-zlib": "Compressed output from Request::initSession()"
     },
     "autoload": {
